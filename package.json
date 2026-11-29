@@ -1,0 +1,15 @@
+{
+  "name": "algorithms-ch1-study",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Interactive study site for Chapter 1 of Levitin's Introduction to the Design & Analysis of Algorithms.",
+  "scripts": {
+    "start": "python3 -m http.server 3000 --bind 0.0.0.0",
+    "check": "node --check assets/app.js && node --check assets/data.js && node --check assets/widgets.js && node --check assets/quiz.js && node --check assets/notes.js && node --check assets/splitter.js && node --check assets/import.js",
+    "test": "node scripts/test-splitter.mjs"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^4.10.38"
+  }
+}

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Algorithms · Chapter 1 — Interactive Study</title>
+<meta name="description" content="Interactive study companion for Chapter 1 of Levitin's Introduction to the Design & Analysis of Algorithms." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f5f5b'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='26' fill='%23f7f4ec' text-anchor='middle'%3E%E2%88%91%3C/text%3E%3C/svg%3E" />
+<link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <a class="brand" href="#intro">
+      <span class="brand-mark">D&amp;A</span>
+      <span class="brand-text">
+        <strong>Algorithms</strong>
+        <small>Chapter 1 · study companion</small>
+      </span>
+    </a>
+    <div class="topbar-right">
+      <div class="progress-chip" title="Sections studied">
+        <svg viewBox="0 0 36 36" class="ring" aria-hidden="true">
+          <circle class="ring-bg" cx="18" cy="18" r="15.5" />
+          <circle class="ring-fg" id="ringFg" cx="18" cy="18" r="15.5" />
+        </svg>
+        <span id="progressLabel">0%</span>
+      </div>
+      <button class="ghost-btn" id="resetBtn" title="Clear saved progress">Reset</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <nav id="nav" aria-label="Chapters"></nav>
+      <p class="sidebar-note">Built from lecture notes for Levitin, <em>Introduction to the Design &amp; Analysis of Algorithms</em>, 3rd ed., Ch. 1.</p>
+    </aside>
+
+    <main id="main" tabindex="-1">
+      <div id="view"></div>
+    </main>
+  </div>
+
+  <script type="module" src="assets/app.js"></script>
+</body>
+</html>
