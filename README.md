@@ -1,5 +1,7 @@
 # Design & Analysis of Algorithms — Chapter 1 Study Guide
 
+[![Checks](https://github.com/BlancOtg/design-analysis-algorithms-notes/actions/workflows/check.yml/badge.svg)](https://github.com/BlancOtg/design-analysis-algorithms-notes/actions/workflows/check.yml)
+
 An interactive study site built from my Chapter 1 notes on Levitin's *Introduction to the Design & Analysis of Algorithms*. It is a plain static site — no build step, no frameworks, no server code — so it runs anywhere that can serve files.
 
 **Live site:** https://blancotg.github.io/design-analysis-algorithms-notes/
